@@ -1,0 +1,125 @@
+/* Google Font */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Center Container */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Glassmorphism Login Box */
+.login-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 35px 30px;
+    border-radius: 15px;
+    color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Floating Label Inputs */
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1.4px solid rgba(255, 255, 255, 0.6);
+    outline: none;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0 5px;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+/* Animation for floating labels */
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -8px;
+    left: 10px;
+    font-size: 12px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 0 6px;
+    border-radius: 3px;
+}
+
+/* Login Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #ffffff;
+    color: #2575fc;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e4e4e4;
+}
+
+/* Register Text */
+.register-text {
+    text-align: center;
+    margin-top: 15px;
+    color: #fff;
+}
+
+.register-text a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Fade & Slide Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
